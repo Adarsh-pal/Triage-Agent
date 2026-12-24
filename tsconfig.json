@@ -9,5 +9,5 @@
     "resolveJsonModule": true,
     "outDir": "dist"
   },
-  "include": ["packages/**/*", "evals/**/*"]
+  "include": ["packages/**/*", "apps/mcp-server/**/*", "evals/**/*"]
 }
