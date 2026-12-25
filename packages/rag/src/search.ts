@@ -1,5 +1,5 @@
-import { pool } from "./db.js";
-import { embedQuery } from "./embed.js";
+import { pool } from "./db";
+import { embedQuery } from "./embed";
 
 export type SearchMode = "hybrid" | "vector_only";
 

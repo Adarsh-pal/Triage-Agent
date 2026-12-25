@@ -12,7 +12,8 @@
     "mcp:http": "tsx apps/mcp-server/src/http.ts",
     "mcp:stdio": "tsx apps/mcp-server/src/stdio.ts",
     "test:mcp": "tsx apps/mcp-server/src/test-mcp.ts",
-    "test:agent": "tsx packages/agent/src/test-agent.ts"
+    "test:agent": "tsx packages/agent/src/test-agent.ts",
+    "web:dev": "next dev apps/web -p 3000"
   },
   "dependencies": {
     "@google/genai": "^1.0.0",
@@ -21,13 +22,19 @@
     "@modelcontextprotocol/sdk": "^1.32.3",
     "dotenv": "^16.4.7",
     "express": "^5.3.0",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
     "pg": "^8.13.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "zod": "^3.24.2"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^22.10.0",
     "@types/pg": "^8.11.10",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2"
   }

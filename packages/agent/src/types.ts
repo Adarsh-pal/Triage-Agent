@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { SearchMode } from "../../rag/src/search.js";
+import type { SearchMode } from "../../rag/src/search";
 
 export const VALID_SERVICES = [
   "api-gateway",

@@ -8,10 +8,10 @@ import {
   interrupt,
 } from "@langchain/langgraph";
 import { PostgresSaver } from "@langchain/langgraph-checkpoint-postgres";
-import { pool } from "../../rag/src/db.js";
-import { searchRunbooks, type SearchMode } from "../../rag/src/search.js";
-import { FAST_MODEL, PRIMARY_MODEL, generateStructuredJson } from "./llm.js";
-import { callMcpTool } from "./mcp-client.js";
+import { pool } from "../../rag/src/db";
+import { searchRunbooks, type SearchMode } from "../../rag/src/search";
+import { FAST_MODEL, PRIMARY_MODEL, generateStructuredJson } from "./llm";
+import { callMcpTool } from "./mcp-client";
 import {
   EvidenceGradeSchema,
   PlanOutputSchema,
@@ -25,7 +25,7 @@ import {
   type ToolCallRequest,
   type ToolTraceEntry,
   type TriageReport,
-} from "./types.js";
+} from "./types";
 
 const MAX_ITERATIONS = 3;
 
